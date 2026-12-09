@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "totaluptime-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "httpTimeout",
+        "valueType": "number",
+        "labelKey": "plugin.totaluptime-dns.config.httpTimeout"
+      }
+    ]
+  }
+}

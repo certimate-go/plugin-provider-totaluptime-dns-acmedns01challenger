@@ -1,0 +1,7 @@
+{
+  "plugin.totaluptime-dns.name": "Total Uptime",
+  "plugin.totaluptime-dns.description": "ACME DNS-01 via Total Uptime.",
+  "plugin.totaluptime-dns.access.username": "Username",
+  "plugin.totaluptime-dns.access.password": "Password",
+  "plugin.totaluptime-dns.config.httpTimeout": "API request timeout in seconds"
+}

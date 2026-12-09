@@ -1,0 +1,7 @@
+{
+  "plugin.totaluptime-dns.name": "Total Uptime",
+  "plugin.totaluptime-dns.description": "通过 Total Uptime 完成 ACME DNS-01 验证。",
+  "plugin.totaluptime-dns.access.username": "用户名",
+  "plugin.totaluptime-dns.access.password": "密码",
+  "plugin.totaluptime-dns.config.httpTimeout": "HTTP 超时"
+}
